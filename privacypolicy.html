@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gizlilik Politikası | SERBIL - Oto Servis Yönetim Sistemi</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#00000b",
+                        "on-primary": "#ffffff",
+                        "primary-container": "#1a1a2e",
+                        "on-primary-container": "#83829b",
+                        "secondary": "#f97316",
+                        "on-secondary": "#ffffff",
+                        "background": "#fcf8fa",
+                        "surface": "#ffffff",
+                        "surface-container": "#f1edef",
+                        "outline": "#78767d",
+                        "outline-variant": "#c8c5cd",
+                        "info-box": "#f0f4ff",
+                        "info-border": "#3b82f6",
+                        "warning-box": "#fff7ed",
+                        "warning-border": "#f97316"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    spacing: {
+                        "margin-desktop": "32px",
+                        "gutter": "24px",
+                        "container-max": "1440px",
+                        "margin-mobile": "16px",
+                        "base": "8px"
+                    },
+                    fontFamily: {
+                        "body-md": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "title-lg": ["Inter"],
+                        "label-md": ["Inter"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; background-color: #f8fafc; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; vertical-align: middle; }
+        .toc-link.active { color: #f97316; font-weight: 600; }
+        #progress-bar { transition: width 0.1s ease-out; }
+        .content-section h2 { border-left: 4px solid #f97316; padding-left: 16px; }
+        .sticky-toc { top: 120px; }
+    </style>
+</head>
+<body class="text-on-background selection:bg-secondary/30">
+<!-- Reading Progress Bar -->
+<div class="fixed top-0 left-0 w-full h-1 bg-gray-200 z-[100]">
+<div class="h-full bg-secondary w-0" id="progress-bar"></div>
+</div>
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full bg-primary-container/95 backdrop-blur-md text-on-primary z-50 border-b border-white/10 shadow-sm">
+<nav class="flex justify-between items-center px-margin-desktop py-4 max-w-container-max mx-auto w-full">
+<div class="flex items-center gap-2">
+<span class="text-secondary font-bold text-headline-md tracking-tight">SERBIL</span>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-on-primary/80 font-medium hover:text-on-primary transition-colors text-body-md" href="#">Ana Sayfa</a>
+<a class="text-on-primary/80 font-medium hover:text-on-primary transition-colors text-body-md" href="#">Özellikler</a>
+<a class="text-on-primary font-semibold border-b-2 border-secondary pb-1 text-body-md" href="#hero">Gizlilik</a>
+<a class="text-on-primary/80 font-medium hover:text-on-primary transition-colors text-body-md" href="#">Hesap Sil</a>
+<a class="text-on-primary/80 font-medium hover:text-on-primary transition-colors text-body-md" href="#">İletişim</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="hidden md:block bg-secondary text-white px-6 py-2 rounded-lg font-semibold hover:opacity-90 transition-opacity text-body-md">
+                    Uygulamayı İndir
+                </button>
+<button class="md:hidden text-on-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+</header>
+<!-- Hero Header -->
+<section class="pt-24 pb-12 bg-primary-container text-on-primary" id="hero">
+<div class="max-w-container-max mx-auto px-margin-desktop mt-8">
+<nav class="flex items-center gap-2 text-on-primary/60 text-label-md mb-6">
+<span>Ana Sayfa</span>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span class="text-on-primary">Gizlilik Politikası</span>
+</nav>
+<div class="max-w-4xl">
+<h1 class="font-headline-lg text-headline-lg mb-4">Gizlilik Politikası</h1>
+<p class="text-on-primary/70 text-body-lg mb-8 leading-relaxed">
+                    SERBIL olarak verilerinizin güvenliği ve gizliliği en büyük önceliğimizdir. Bu döküman, verilerinizin nasıl toplandığını ve işlendiğini şeffaf bir şekilde açıklar.
+                </p>
+<div class="flex flex-wrap gap-3">
+<span class="px-4 py-1.5 bg-white/10 rounded-full text-label-md flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary">update</span>
+                        Son Güncelleme: Haziran 2025
+                    </span>
+<span class="px-4 py-1.5 bg-white/10 rounded-full text-label-md flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary">check_circle</span>
+                        App Store &amp; Google Play Uyumlu
+                    </span>
+</div>
+</div>
+</div>
+</section>
+<!-- Main Content Layout -->
+<main class="max-w-container-max mx-auto px-margin-desktop py-12 flex flex-col md:flex-row gap-gutter">
+<!-- Sticky Table of Contents -->
+<aside class="hidden md:block w-[240px] shrink-0">
+<div class="sticky sticky-toc p-6 bg-white rounded-xl border border-outline-variant shadow-sm">
+<h3 class="text-primary font-bold mb-4 text-title-lg">İçerik</h3>
+<nav class="flex flex-col gap-3">
+<a class="toc-link text-body-md text-on-surface-variant hover:text-secondary flex gap-2" href="#sec-1"><span>1.</span> Giriş ve Kapsam</a>
+<a class="toc-link text-body-md text-on-surface-variant hover:text-secondary flex gap-2" href="#sec-2"><span>2.</span> Veri Sorumlusu</a>
+<a class="toc-link text-body-md text-on-surface-variant hover:text-secondary flex gap-2" href="#sec-3"><span>3.</span> Toplanan Veriler</a>
+<a class="toc-link text-body-md text-on-surface-variant hover:text-secondary flex gap-2" href="#sec-4"><span>4.</span> Kullanım Amacı</a>
+<a class="toc-link text-body-md text-on-surface-variant hover:text-secondary flex gap-2" href="#sec-5"><span>5.</span> Saklama Süresi</a>
+<a class="toc-link text-body-md text-on-surface-variant hover:text-secondary flex gap-2" href="#sec-6"><span>6.</span> Hesap Silme</a>
+<a class="toc-link text-body-md text-on-surface-variant hover:text-secondary flex gap-2" href="#sec-7"><span>7.</span> Güvenlik</a>
+<a class="toc-link text-body-md text-on-surface-variant hover:text-secondary flex gap-2" href="#sec-8"><span>8.</span> 3. Taraf Paylaşım</a>
+<a class="toc-link text-body-md text-on-surface-variant hover:text-secondary flex gap-2" href="#sec-9"><span>9.</span> Çocukların Verileri</a>
+<a class="toc-link text-body-md text-on-surface-variant hover:text-secondary flex gap-2" href="#sec-10"><span>10.</span> KVKK Haklarınız</a>
+<a class="toc-link text-body-md text-on-surface-variant hover:text-secondary flex gap-2" href="#sec-11"><span>11.</span> Mağaza Uyumu</a>
+<a class="toc-link text-body-md text-on-surface-variant hover:text-secondary flex gap-2" href="#sec-12"><span>12.</span> Değişiklikler</a>
+<a class="toc-link text-body-md text-on-surface-variant hover:text-secondary flex gap-2" href="#sec-13"><span>13.</span> İletişim</a>
+</nav>
+</div>
+</aside>
+<!-- Document Content -->
+<div class="w-full max-w-[760px] bg-white rounded-xl border border-outline-variant shadow-sm p-8 md:p-12 space-y-12">
+<!-- Section 1 -->
+<section class="content-section scroll-mt-32" id="sec-1">
+<h2 class="text-headline-md font-bold text-primary-container mb-6">1. Giriş ve Kapsam</h2>
+<p class="text-body-lg leading-relaxed text-on-surface-variant">
+                    SERBIL ("Uygulama"), otomotiv servis işletmecilerinin iş akışlarını dijitalleştirmek üzere tasarlanmış bir yönetim platformudur. Bu politika, mobil uygulamamız ve web panelimiz üzerinden erişilen tüm hizmetler için geçerlidir. Kullanıcılarımızın kişisel verilerini 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) ve uluslararası standartlara uygun olarak işlemekteyiz.
+                </p>
+</section>
+<!-- Section 2 -->
+<section class="content-section scroll-mt-32" id="sec-2">
+<h2 class="text-headline-md font-bold text-primary-container mb-6">2. Veri Sorumlusu</h2>
+<div class="overflow-hidden rounded-lg border border-outline-variant">
+<table class="w-full text-left text-body-md">
+<thead class="bg-primary-container text-on-primary">
+<tr>
+<th class="p-4 font-semibold">Unvan / Bilgi</th>
+<th class="p-4 font-semibold">Açıklama</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant">
+<tr class="bg-white">
+<td class="p-4 font-semibold text-primary">Veri Sorumlusu</td>
+<td class="p-4">SERBIL Teknoloji A.Ş.</td>
+</tr>
+<tr class="bg-background">
+<td class="p-4 font-semibold text-primary">Adres</td>
+<td class="p-4">İTÜ Teknokent, Maslak No:12, İstanbul</td>
+</tr>
+<tr class="bg-white">
+<td class="p-4 font-semibold text-primary">Vergi No</td>
+<td class="p-4">9876543210</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<!-- Section 3 -->
+<section class="content-section scroll-mt-32" id="sec-3">
+<h2 class="text-headline-md font-bold text-primary-container mb-6">3. Toplanan Kişisel Veriler</h2>
+<div class="space-y-6">
+<div>
+<h3 class="text-title-lg font-bold text-primary mb-3">3.1 Kimlik ve İletişim Bilgileri</h3>
+<p class="text-body-md text-on-surface-variant">Ad-soyad, telefon numarası, e-posta adresi, işletme adı ve vergi dairesi bilgileri.</p>
+</div>
+<div>
+<h3 class="text-title-lg font-bold text-primary mb-3">3.2 Araç ve Servis Kayıtları</h3>
+<p class="text-body-md text-on-surface-variant">Plaka bilgisi, şasi numarası, kilometre bilgisi ve müşterilerinize ait geçmiş servis dökümleri.</p>
+</div>
+<div>
+<h3 class="text-title-lg font-bold text-primary mb-3">3.3 Kullanım Verileri</h3>
+<p class="text-body-md text-on-surface-variant">Uygulama içi hareketler, hata logları, cihaz modeli ve IP adresi gibi teknik tanımlayıcılar.</p>
+</div>
+<div class="bg-info-box border-l-4 border-info-border p-5 rounded-r-lg">
+<div class="flex gap-3">
+<span class="material-symbols-outlined text-info-border">info</span>
+<p class="text-body-md text-primary font-medium">3.4 Hassas Veriler Hakkında: SERBIL, dini inanç, sağlık bilgisi gibi özel nitelikli kişisel verileri asla talep etmez ve işlemez.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 4 -->
+<section class="content-section scroll-mt-32" id="sec-4">
+<h2 class="text-headline-md font-bold text-primary-container mb-6">4. Verilerin Kullanım Amacı</h2>
+<ul class="list-disc list-inside space-y-3 text-body-md text-on-surface-variant mb-6">
+<li>Hesap oluşturma ve kullanıcı kimlik doğrulama.</li>
+<li>Oto servis süreçlerinin yönetilmesi ve faturalandırma.</li>
+<li>SMS ve e-posta yoluyla müşterilerinize servis hatırlatmaları gönderilmesi.</li>
+<li>Uygulama performansının iyileştirilmesi ve teknik desteğin sağlanması.</li>
+</ul>
+<div class="bg-warning-box border border-warning-border p-5 rounded-lg">
+<div class="flex gap-3">
+<span class="material-symbols-outlined text-warning-border">warning</span>
+<div>
+<p class="text-body-md text-primary font-bold mb-1">Dikkat Edilmesi Gereken Husus</p>
+<p class="text-body-md text-on-surface-variant">Verileriniz kesinlikle üçüncü taraf reklam şirketlerine satılmaz veya pazarlama amaçlı paylaşılmaz.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 5 -->
+<section class="content-section scroll-mt-32" id="sec-5">
+<h2 class="text-headline-md font-bold text-primary-container mb-6">5. Veri Saklama Süresi</h2>
+<div class="overflow-hidden rounded-lg border border-outline-variant">
+<table class="w-full text-left text-body-md">
+<thead class="bg-primary-container text-on-primary">
+<tr>
+<th class="p-4 font-semibold">Veri Tipi</th>
+<th class="p-4 font-semibold">Süre</th>
+<th class="p-4 font-semibold">Açıklama</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant">
+<tr class="bg-white">
+<td class="p-4 font-semibold text-primary">Kullanıcı Profil Verileri</td>
+<td class="p-4">Üyelik Boyunca</td>
+<td class="p-4">Hesap kapatıldıktan 90 gün sonra silinir.</td>
+</tr>
+<tr class="bg-background">
+<td class="p-4 font-semibold text-primary">Mali Kayıtlar</td>
+<td class="p-4">10 Yıl</td>
+<td class="p-4">Yasal mevzuat gereği saklanır.</td>
+</tr>
+<tr class="bg-white">
+<td class="p-4 font-semibold text-primary">Analitik Loglar</td>
+<td class="p-4">24 Ay</td>
+<td class="p-4">İstatistiksel amaçlı anonimleştirilerek tutulur.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<!-- Section 6 -->
+<section class="content-section scroll-mt-32" id="sec-6">
+<h2 class="text-headline-md font-bold text-primary-container mb-6">6. Hesap Silme ve Veri Taşınabilirliği</h2>
+<div class="grid md:grid-cols-2 gap-6">
+<div class="p-6 border border-outline-variant rounded-xl hover:shadow-md transition-shadow">
+<span class="material-symbols-outlined text-secondary text-[40px] mb-4">smartphone</span>
+<h4 class="font-bold text-primary mb-2">Uygulama Üzerinden</h4>
+<p class="text-body-md text-on-surface-variant">Profil Ayarları &gt; Hesabımı Sil adımlarını takip ederek hesabınızı ve tüm ilişkili verilerinizi anında silebilirsiniz.</p>
+</div>
+<div class="p-6 border border-outline-variant rounded-xl hover:shadow-md transition-shadow">
+<span class="material-symbols-outlined text-secondary text-[40px] mb-4">mail</span>
+<h4 class="font-bold text-primary mb-2">E-Posta Yoluyla</h4>
+<p class="text-body-md text-on-surface-variant">kayitli e-postanız üzerinden privacy@serbil.com adresine talep göndererek verilerinizin dökümünü talep edebilirsiniz.</p>
+</div>
+</div>
+</section>
+<!-- Section 10 -->
+<section class="content-section scroll-mt-32" id="sec-10">
+<h2 class="text-headline-md font-bold text-primary-container mb-6">10. KVKK Kapsamındaki Haklarınız</h2>
+<div class="grid md:grid-cols-2 gap-x-8 gap-y-4">
+<div class="flex items-start gap-4">
+<div class="w-8 h-8 rounded-full bg-secondary text-white flex items-center justify-center shrink-0 font-bold text-label-md">1</div>
+<p class="text-body-md">Kişisel veri işlenip işlenmediğini öğrenme</p>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-8 h-8 rounded-full bg-secondary text-white flex items-center justify-center shrink-0 font-bold text-label-md">2</div>
+<p class="text-body-md">İşlenmişse buna ilişkin bilgi talep etme</p>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-8 h-8 rounded-full bg-secondary text-white flex items-center justify-center shrink-0 font-bold text-label-md">3</div>
+<p class="text-body-md">Verilerin düzeltilmesini isteme</p>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-8 h-8 rounded-full bg-secondary text-white flex items-center justify-center shrink-0 font-bold text-label-md">4</div>
+<p class="text-body-md">Silinmesini veya yok edilmesini isteme</p>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-8 h-8 rounded-full bg-secondary text-white flex items-center justify-center shrink-0 font-bold text-label-md">5</div>
+<p class="text-body-md">İşlemenin kısıtlanmasını talep etme</p>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-8 h-8 rounded-full bg-secondary text-white flex items-center justify-center shrink-0 font-bold text-label-md">6</div>
+<p class="text-body-md">Veri aktarım hakkını kullanma</p>
+</div>
+</div>
+</section>
+<!-- Section 13 -->
+<section class="content-section scroll-mt-32" id="sec-13">
+<h2 class="text-headline-md font-bold text-primary-container mb-6">13. İletişim</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+<div class="p-6 bg-background rounded-xl border border-outline-variant text-center">
+<span class="material-symbols-outlined text-primary mb-2">support_agent</span>
+<h5 class="font-bold text-primary text-body-md">Destek</h5>
+<p class="text-label-md text-on-surface-variant">destek@serbil.com</p>
+</div>
+<div class="p-6 bg-background rounded-xl border border-outline-variant text-center">
+<span class="material-symbols-outlined text-primary mb-2">lock</span>
+<h5 class="font-bold text-primary text-body-md">Gizlilik</h5>
+<p class="text-label-md text-on-surface-variant">privacy@serbil.com</p>
+</div>
+<div class="p-6 bg-background rounded-xl border border-outline-variant text-center">
+<span class="material-symbols-outlined text-primary mb-2">delete_forever</span>
+<h5 class="font-bold text-primary text-body-md">Veri Silme</h5>
+<p class="text-label-md text-on-surface-variant">delete@serbil.com</p>
+</div>
+</div>
+</section>
+</div>
+</main>
+<!-- Floating Back to Top -->
+<button class="fixed bottom-8 right-8 bg-secondary text-white w-12 h-12 rounded-full shadow-lg flex items-center justify-center hover:scale-110 transition-transform z-[60]" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+<span class="material-symbols-outlined">expand_less</span>
+</button>
+<!-- Footer -->
+<footer class="bg-primary text-on-primary">
+<div class="max-w-container-max mx-auto px-margin-desktop py-12 grid grid-cols-1 md:grid-cols-4 gap-gutter">
+<div class="col-span-1 md:col-span-1">
+<div class="text-headline-md font-bold mb-4">SERBIL</div>
+<p class="text-body-md text-on-primary/60 mb-6">Oto servis yönetiminde dijital dönüşümün öncüsü.</p>
+<div class="flex gap-4">
+<img class="h-10" data-alt="Official dark mode app store badge for iOS download" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDu4K94XBVIDtM9DORbBGaj_7C5g39FuhK9PmiDSGu6qwVfhpRIa0vdnCIXkoQLzZALnOa50IX-dv7wQlHigMXYQrrM6TKWy9B3OG8H88jUJ9pRnXfo9QlrCebiT5zUYeYoTWZtYCDKhStFBzN1ykpQEbATXA_KnJC0fDEgc7C_BTzQcYOWHPbRhfMJnb9PE5K4RzAyeC57lcPWGO18gPWzsPpfEeMHh1we-KKhL-G3tYy33D-GvQJcTTW6a_xbxMCHUMzXzG41oRYA"/>
+<img class="h-10" data-alt="Official dark mode google play store badge for android download" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-kmeecxDeUtKuHLAZ09mtrAj0dRzxOnwLZDsc4yXKWvgDhMCyk4z6fGC4kXml_puC1GPKO85_2xtRDdJLbq-x_hjp1DTM5pxuDjL_bGtB7ckvyRJv-fzqsJSr0Hth1xRyuCCkrZEpRvYfrFuz9wxn5ZUABVRe0uPLu_cVt1JvI3arVlbgvisQHwS_V6MUZsRy8BX75s8cmZHDcpyEdKes7jHWAoTNOUG38TDWjVylQXZy5iI2gztX3kKyQ_d51IHxTCiZ_w4LUxCw"/>
+</div>
+</div>
+<div>
+<h4 class="font-bold mb-4 text-body-lg">Hızlı Bağlantılar</h4>
+<ul class="space-y-2 text-body-md text-on-primary/60">
+<li><a class="hover:text-secondary transition-colors" href="#">Ana Sayfa</a></li>
+<li><a class="hover:text-secondary transition-colors" href="#">Özellikler</a></li>
+<li><a class="hover:text-secondary transition-colors" href="#">Fiyatlandırma</a></li>
+<li><a class="hover:text-secondary transition-colors" href="#">Referanslar</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-4 text-body-lg">Kurumsal</h4>
+<ul class="space-y-2 text-body-md text-on-primary/60">
+<li><a class="hover:text-secondary transition-colors" href="#">Hakkımızda</a></li>
+<li><a class="hover:text-secondary transition-colors" href="#">Kariyer</a></li>
+<li><a class="hover:text-secondary transition-colors" href="#">Blog</a></li>
+<li><a class="hover:text-secondary transition-colors" href="#">İletişim</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-4 text-body-lg">Yasal</h4>
+<ul class="space-y-2 text-body-md text-on-primary/60">
+<li><a class="hover:text-secondary transition-colors" href="#">Kullanım Koşulları</a></li>
+<li><a class="hover:text-secondary transition-colors font-bold text-on-primary" href="#">Gizlilik Politikası</a></li>
+<li><a class="hover:text-secondary transition-colors" href="#">Çerez Politikası</a></li>
+</ul>
+</div>
+</div>
+<div class="border-t border-white/10 py-6 text-center text-label-md text-on-primary/40">
+            © 2025 SERBIL TEKNOLOJİ A.Ş. Tüm hakları saklıdır.
+        </div>
+</footer>
+<script>
+        // Progress Bar logic
+        window.onscroll = function() {
+            let winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+            let height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            let scrolled = (winScroll / height) * 100;
+            document.getElementById("progress-bar").style.width = scrolled + "%";
+            
+            // TOC active state logic
+            const sections = document.querySelectorAll('.content-section');
+            const navLinks = document.querySelectorAll('.toc-link');
+            
+            let current = "";
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                if (pageYOffset >= sectionTop - 150) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href').includes(current)) {
+                    link.classList.add('active');
+                }
+            });
+        };
+    </script>
+</body></html>
